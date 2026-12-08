@@ -1,6 +1,6 @@
 {
  "source": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/",
- "updated": "2026-12-08T10:55:52Z",
+ "updated": "2026-12-08T23:33:30Z",
  "sessions": [
   {
    "id": "1304040",
@@ -9381,7 +9381,7 @@
    "room": "Salt Palace | Level 1 | Solutions Showcase | Halls 5 | Cosmic Canyon Zone | Cloud Native Theater",
    "speakers": [
     "Andrey Velichkevich",
-    "Valentina Rodriguez Sosa"
+    "Valentina Rodriguez"
    ],
    "track": "Cloud Native Theater",
    "level": "",
@@ -10671,7 +10671,7 @@
    "end": "2026-11-11T14:30:00",
    "room": "Salt Palace | Level 1 | Solutions Showcase | Halls 5 | Cosmic Canyon Zone | Cloud Native Theater",
    "speakers": [
-    "Valentina Rodriguez Sosa"
+    "Valentina Rodriguez"
    ],
    "track": "Cloud Native Theater",
    "level": "",
@@ -11052,7 +11052,7 @@
    "end": "2026-11-11T15:40:00",
    "room": "Salt Palace | Level 2 | 250 A-C",
    "speakers": [
-    "Valentina Rodriguez Sosa",
+    "Valentina Rodriguez",
     "Alexander Perlman",
     "Christian Heusel",
     "Shivay Lamba",
