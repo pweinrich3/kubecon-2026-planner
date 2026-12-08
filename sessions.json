@@ -1,6 +1,6 @@
 {
  "source": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/",
- "updated": "2026-12-04T13:53:21Z",
+ "updated": "2026-12-08T10:55:52Z",
  "sessions": [
   {
    "id": "1304040",
@@ -12975,7 +12975,8 @@
    "level": "",
    "tags": [
     "Node Lifecycle",
-    "▶ Recording"
+    "▶ Recording",
+    "↓ Slides"
    ],
    "description": [
     "Kubernetes disruption handling is evolving from a collection of custom solutions and workarounds into a more cooperative lifecycle model. Join the Node Lifecycle Working Group for an update on two key efforts: the Eviction Request API for workload disruption coordination, and Specialized Lifecycle Management.",
@@ -12983,6 +12984,10 @@
     "We will also cover Node Lifecycle Conditions, the v1alpha foundation for Specialized Lifecycle Management. This change introduces new conditions to Nodes for draining and node maintenance. A shared condition model gives Kubernetes components and ecosystem controllers a common place to observe the Node lifecycle."
    ],
    "links": [
+    {
+     "label": "Slides",
+     "url": "https://sessionize.com/download/ctafxegcarrefgau~GP7osGrA4MMUQiPhwx6tvj.pdf~the-future-of-kubernetes-eviction-and-node-lifecycle.pptx.pdf"
+    },
     {
      "label": "Recording",
      "url": "https://www.youtube.com/watch?v=t8bC3AJ7coo"
