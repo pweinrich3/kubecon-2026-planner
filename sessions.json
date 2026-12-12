@@ -1,6 +1,6 @@
 {
  "source": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/",
- "updated": "2026-12-08T23:33:30Z",
+ "updated": "2026-12-12T05:52:57Z",
  "sessions": [
   {
    "id": "1304040",
@@ -569,7 +569,7 @@
   },
   {
    "id": "1289832",
-   "title": "OpenChoreo: Developer Platform for Both Humans and Agents",
+   "title": "OpenRiti (formerly OpenChoreo): Developer Platform for Both Humans and Agents",
    "start": "2026-11-09T10:01:00",
    "end": "2026-11-09T10:06:00",
    "room": "Hyatt Regency | Level 4 | Regency Ballroom B-D",
@@ -583,8 +583,9 @@
     "▶ Recording"
    ],
    "description": [
-    "Kubernetes gives platform teams powerful building blocks. But turning those into a real developer experience takes months of work. OpenChoreo is a complete, open-source developer platform for Kubernetes. It's ready to use from day one, for both humans and agents.",
-    "In this lightning talk, I'll walk through how OpenChoreo provides development and platform abstractions on top of Kubernetes. It comes with a Backstage-powered developer portal, plus built-in CI/CD, GitOps, and observability. Developers can self-serve deployments without needing to be Kubernetes experts.",
+    "OpenRiti (formerly OpenChoreo): Developer Platform for Both Humans and Agents – Sameera Jayasoma, Choreo Labs (formerly WSO2)",
+    "Kubernetes gives platform teams powerful building blocks. But turning those into a real developer experience takes months of work. OpenRiti (formerly OpenChoreo) is a complete, open-source developer platform for Kubernetes. It's ready to use from day one, for both humans and agents.",
+    "In this lightning talk, I'll walk through how OpenRiti provides development and platform abstractions on top of Kubernetes. It comes with a Backstage-powered developer portal, plus built-in CI/CD, GitOps, and observability. Developers can self-serve deployments without needing to be Kubernetes experts.",
     "These same abstractions also work well for AI agents. Agents need to build, deploy, and operate workloads too, often alongside humans. I'll share what it means to design a platform that serves both audiences from the start."
    ],
    "links": [
@@ -5306,12 +5307,12 @@
   },
   {
    "id": "1334816",
-   "title": "After Admission: Kernel Enforcement for Agents Kyverno Let In",
+   "title": "Intelligent AI/ML Workload Placement At Scale: Unifying Kueue and Kyverno",
    "start": "2026-11-10T15:15:00",
    "end": "2026-11-10T15:40:00",
    "room": "Salt Palace | Level 1 | Solutions Showcase | Halls 5 | Cosmic Canyon Zone | Cloud Native Theater",
    "speakers": [
-    "Sal Kimmich"
+    "Saurabh Garg"
    ],
    "track": "Cloud Native Theater",
    "level": "",
@@ -5320,7 +5321,7 @@
     "▶ Recording"
    ],
    "description": [
-    "Kyverno decides what gets admitted. It has no say over what an agent does once its pod is Running. This demo starts there: an agent pod, image verified, told to clean up a namespace. It reaches for its mounted service account token and the kernel says no. It calls the API server anyway, with a phantom token nono-proxy swaps for the real one, so the agent never holds the credential. It tries a delete, hits an endpoint policy, and waits on a webhook for the answer. Every step lands in a tamper-evident audit ledger the agent cannot reach. Nothing replaced. Admission control keeps the front door. nono, Apache-2.0 and written in Rust, takes the calls that come after."
+    "H100 rental prices have surged 29–55% YoY, making every idle or misplaced AI/ML workload a direct hit to the bottom line. Dispatching AI/ML workloads is solved. Intelligent placement across heterogeneous GPU clusters, multiple clouds, and competing business constraints is not.\nOuterbounds uses Kyverno's policy-as-code model to orchestrate AI/ML tasks built on Metaflow across heterogeneous clusters. Dispatch worked but couldn't make intelligent placement decisions accounting for team priorities, data locality, hardware availability, or business requirements.\nWe unified Kueue and Kyverno, where placement intent and enforcement are expressed as policy. Conditional Kueue's encode GPU model, network substrate and capacity gate workload admission. Every placement decision is auditable, versioned, and enforceable without custom controller code. CEL policies enforce business requirements at admission ( preemption, os arch, instance type, compliance) , without bespoke logic or escape hatches"
    ],
    "links": [
     {
@@ -14460,8 +14461,9 @@
     "▶ Recording"
    ],
    "description": [
+    "MCP Was the Easy Half, The Rest Was a Skill Issue – Lakmal Warusawithana, Choreo Labs (formerly WSO2)",
     "MCP made our developer platform visible to agents, but that turned out to be the easy half, because listing tools is not the same as teaching an agent how a platform works. The model still has to know which tool to use, what has to happen first, and what the nouns in your product actually mean.",
-    "We shipped MCP for OpenChoreo, our CNCF Sandbox developer platform, and watched it fail in normal use: the agent picked the wrong tool, looped on broken paths, and skipped steps it had no way to know about.",
+    "We shipped MCP for OpenRiti (formerly OpenChoreo), our CNCF Sandbox developer platform, and watched it fail in normal use: the agent picked the wrong tool, looped on broken paths, and skipped steps it had no way to know about.",
     "Agent Skills closed most of that gap, but not every Skill helped, long prose buried the useful context, API-reference-style Skills mostly got ignored, and the ones that worked were short and shaped around decisions, closer to how you would onboard a new teammate than how you would write public docs.",
     "This talk is an experience report from doing that work, what we tried, what we deleted, which patterns held up under real agent loops, and how we keep Skills honest in CI."
    ],
